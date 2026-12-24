@@ -30,7 +30,7 @@ REQUIRE_VALIDITY_FOR_TTS = False
 MAX_TTS_CHARS = int(os.getenv("MAX_TTS_CHARS", "200"))
 
 DEFAULT_MODELS = [
-      {"id": "0f57b9f5c27e47f380193e4233126f5d", "name": "Mariya🤷‍♀️"},
+    {"id": "0f57b9f5c27e47f380193e4233126f5d", "name": "Mariya🤷‍♀️"},
     {"id": "89caeb03934840e791f7d13e9c03b6ef", "name": "Daisy🧕"},
     {"id": "8a7f5c27e2e04596b079e78a475d852b", "name": "Lacy🙇‍♀️"},
     {"id": "40f0abb2160447398a0f82833549574f", "name": "Raisa🙆"},
